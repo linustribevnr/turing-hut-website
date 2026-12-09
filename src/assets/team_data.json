@@ -722,6 +722,13 @@
     ],
     "2026-2027": [
       {
+        "name": "Souchith Reddy",
+        "image": "Souchith_2027.jpg",
+        "designation": "Problem Setting",
+        "linkedin": "https://www.linkedin.com/in/souchithreddy/",
+        "cpprofile": "https://codeforces.com/profile/souchith07"
+      },
+      {
         "name": "SaiTeja Bingi",
         "image": "SaiTeja_2027.jpg",
         "designation": "Problem Setting",
@@ -734,6 +741,13 @@
         "designation": "Problem Setting",
         "linkedin": "https://www.linkedin.com/in/karthikchlv/",
         "cpprofile": "https://codeforces.com/profile/karthik_zero"
+      },
+      {
+        "name": "K Praneeth",
+        "image": "Praneeth_2027.jpg",
+        "designation": "Problem Setting",
+        "linkedin": "https://www.linkedin.com/in/praneeth-kapilavai-b984b3324/",
+        "cpprofile": "https://codeforces.com/profile/praneethexe"
       },
       {
         "name": "Sai Koushik Reddy",
@@ -754,6 +768,12 @@
         "designation": "Development",
         "website": "https://purushotham-prajapati-24.github.io",
         "github": "https://github.com/Purushotham-Prajapati-24"
+      },
+      {
+        "name": "Akshaya Chundi",
+        "image": "Akshaya_2027.jpg",
+        "designation": "Design & Planning",
+        "linkedin": "http://www.linkedin.com/in/akshaya-chundi-82627133a"
       },
       {
         "name": "Anudeep",
@@ -785,25 +805,11 @@
       "cpprofile": "https://codeforces.com/profile/zenithXU"
     },
     {
-      "name": "Souchith Reddy",
-      "image": "Souchith_2027.jpg",
-      "designation": "Problem Setting",
-      "linkedin": "https://www.linkedin.com/in/souchithreddy/",
-      "cpprofile": "https://codeforces.com/profile/souchith07"
-    },
-    {
       "name": "Krishna Manohar",
       "image": "Manohar_2027.jpg",
       "designation": "Problem Setting",
       "linkedin": "https://www.linkedin.com/in/sai-venkata-krishna-manohar-vadlamudi-478363344/",
       "cpprofile": "https://codeforces.com/profile/Manohar_k"
-    },
-    {
-      "name": "K Praneeth",
-      "image": "Praneeth_2027.jpg",
-      "designation": "Problem Setting",
-      "linkedin": "https://www.linkedin.com/in/praneeth-kapilavai-b984b3324/",
-      "cpprofile": "https://codeforces.com/profile/praneethexe"
     },
     {
       "name": "Sadhu Abhilash",
@@ -831,12 +837,6 @@
       "designation": "Development",
       "github": "https://github.com/m-sai-dinesh",
       "website": "https://sai-dinesh.dev/"
-    },
-    {
-      "name": "Akshaya Chundi",
-      "image": "Akshaya_2027.jpg",
-      "designation": "Design & Planning",
-      "linkedin": "http://www.linkedin.com/in/akshaya-chundi-82627133a"
     },
     {
       "name": "Jasti Poojitha",
